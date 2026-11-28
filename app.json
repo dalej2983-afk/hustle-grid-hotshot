@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Hustle Grid: Hotshot",
+    "slug": "hustle-grid-hotshot",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.dalej2983afk.hustlegridhotshot",
+      "versionCode": 1
+    }
+  }
+}
